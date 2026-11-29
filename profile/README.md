@@ -1,71 +1,69 @@
-<h1 align="center">Grainulation</h1>
+<p align="center">
+  <a href="https://grainulation.org"><img src="https://grainulation.org/social.png?v=3" alt="Grainulation: Keep the work behind the answer." width="100%"></a>
+</p>
 
-<p align="center"><strong>Open source tools for AI work.</strong></p>
+<p align="center"><sub><b>OPEN SOURCE TOOLS FOR AI WORK</b></sub></p>
 
 <p align="center">
-  Keep the evidence. Run the work. Check the result.<br>
-  Local-first tools for people who use models and coding agents every day.
+  Our tools keep the evidence and agent work behind a result,<br>
+  so you can see how it was reached and pick up where you left off.
 </p>
 
 <p align="center">
-  <a href="https://grainulation.org"><img src="https://img.shields.io/badge/grainulation.org-fcc830?style=for-the-badge" alt="grainulation.org"></a>
+  <a href="https://grainulation.org"><img src="https://img.shields.io/badge/grainulation.org-8df6ff?style=for-the-badge&labelColor=181618&color=8df6ff" alt="grainulation.org"></a>
+  <a href="https://blog.grainulation.org"><img src="https://img.shields.io/badge/read_the_blog-181618?style=for-the-badge&labelColor=181618&color=242126" alt="Read the blog"></a>
 </p>
 
----
+<br>
 
 <table>
   <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://github.com/grainulation/irrigator"><img src="https://raw.githubusercontent.com/grainulation/irrigator/main/docs/mascot.png" alt="Irrigator" height="130"></a>
-      <h3><a href="https://github.com/grainulation/irrigator">Irrigator</a></h3>
-      <p><strong>Durable local workflows for the coding agents you already use.</strong></p>
-      <p>Plan the graph, run in parallel, then inspect or resume from your terminal. Explicit state, retries and spending boundaries.</p>
-      <p><a href="https://irrigator.dev">irrigator.dev</a></p>
+    <td width="50%" valign="top">
+      <sub><b>01 / RESEARCH THAT COMPILES</b></sub>
+      <h2><a href="https://github.com/grainulation/grainulator"><img src="https://grainulation.org/grainulator-mascot.png" width="36" height="36" align="absmiddle" alt=""></a> Grainulator</h2>
+      Keep findings and sources together, flag gaps in evidence and run the checks you choose. Use it with the agent you already know.
+      <br><br>
+      <a href="https://grainulator.dev"><b>Explore Grainulator ↗</b></a>
     </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://github.com/grainulation/grainulator"><img src="https://raw.githubusercontent.com/grainulation/grainulator/main/docs/mascot.png" alt="Grainulator" height="130"></a>
-      <h3><a href="https://github.com/grainulation/grainulator">Grainulator</a></h3>
-      <p><strong>Evidence and verification for the model you already use.</strong></p>
-      <p>Typed claims, sources and provenance in a local ledger. Conflict checks, clear next actions, sessions you can carry forward.</p>
-      <p><a href="https://grainulator.dev">grainulator.dev</a></p>
+    <td width="50%" valign="top">
+      <sub><b>02 / DURABLE AGENT WORKFLOWS</b></sub>
+      <h2><a href="https://github.com/grainulation/irrigator"><img src="https://grainulation.org/irrigator-mascot.png" width="36" height="36" align="absmiddle" alt=""></a> Irrigator</h2>
+      Put Claude Code, Codex or Antigravity to work on your repo, one task per git worktree. Review each result as a branch and see what's stuck and why. Resume with state and recovery decisions intact.
+      <br><br>
+      <a href="https://irrigator.dev"><b>Explore Irrigator ↗</b></a>
     </td>
   </tr>
 </table>
 
-## Install
+<br>
 
-Both tools ship through one Homebrew tap. Neither demo needs credentials.
+<p align="center"><sub><b>HOW WE BUILD</b></sub></p>
+<h2 align="center">Leave a trail worth following.</h2>
 
-```sh
-brew tap grainulation/homebrew https://github.com/grainulation/homebrew
-brew install grainulation/homebrew/irrigator grainulation/homebrew/grainulator
+<table>
+  <tr>
+    <td width="33%" valign="top"><b>Keep the evidence</b><br>A conclusion should lead back to its sources and checks.</td>
+    <td width="33%" valign="top"><b>Make state visible</b><br>See what finished, what failed and what still needs a decision.</td>
+    <td width="33%" valign="top"><b>Keep people in charge</b><br>Tools organize the work. People decide what to trust and ship.</td>
+  </tr>
+</table>
 
-irrigator demo --run ./first-irrigator-demo
-grainulator demo --dir ./first-grainulator-demo
-```
+<br>
 
-They work with **Claude Code**, **Codex** and **Antigravity** through plugins, and with other agents over MCP.
+<p align="center"><sub><b>FROM THE WORKSHOP</b></sub></p>
+<h2 align="center">Notes as we build.</h2>
+<p align="center">
+  Development notes and project updates from Grainulation.<br>
+  <a href="https://blog.grainulation.org"><b>Visit the blog ↗</b></a>
+</p>
 
-## What's here
+<br>
 
-| Repository | What it is |
-| --- | --- |
-| [**irrigator**](https://github.com/grainulation/irrigator) | Durable workflows for coding agents. One task per git worktree, saved plans and attempts, recovery decisions that never silently replay. Go CLI. |
-| [**grainulator**](https://github.com/grainulation/grainulator) | Evidence ledger and verification loop for research and engineering work. CLI, plugin and MCP server. Node. |
-| [**papers**](https://github.com/grainulation/papers) | Research on evidence and verification in multi-agent systems. Manuscripts, formal proofs, code and the recorded data behind each result. Start with [*Verify, Then Vote*](https://github.com/grainulation/papers/blob/main/papers/verify-then-vote/paper.pdf). |
-| [**homebrew**](https://github.com/grainulation/homebrew) | The tap. Pinned, checksummed release archives for both tools. |
-
-## How we build
-
-- **Local first.** State lives on your disk, in files you can read. No account, no hosted service.
-- **Evidence over assertion.** Claims carry sources and tiers. Results link back to the data that produced them.
-- **Uncertain stays visible.** Work that might have happened is surfaced for a decision, not quietly retried.
-- **Reproducible.** Releases are pinned and checksummed. Papers ship the artifacts to rerun them.
-
-## Get involved
-
-Report bugs and ideas in the repository the tool lives in: [irrigator](https://github.com/grainulation/irrigator/issues), [grainulator](https://github.com/grainulation/grainulator/issues), [papers](https://github.com/grainulation/papers/issues). Installation problems go to the [tap](https://github.com/grainulation/homebrew/issues). Each repo has its own contribution and security policy.
-
-Earlier components such as wheat, bean, silo, orchard, harvest, mill, farmer and barn now live inside [grainulator](https://github.com/grainulation/grainulator).
-
-<p align="center"><sub>Open source. MIT for the tools, Apache 2.0 and CC BY 4.0 for the papers.</sub></p>
+<p align="center">
+  <sub>© Grainulation ·
+  <a href="https://grainulator.dev">Grainulator</a> ·
+  <a href="https://irrigator.dev">Irrigator</a> ·
+  <a href="https://github.com/grainulation/papers">Papers</a> ·
+  <a href="https://github.com/grainulation/homebrew">Homebrew</a> ·
+  <a href="https://blog.grainulation.org">Blog</a></sub>
+</p>
