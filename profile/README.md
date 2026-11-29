@@ -15,7 +15,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">Keep findings and sources together, flag gaps in evidence and run the checks you choose. Use it with the agent you already know.</td>
-    <td width="50%" valign="top">Put Claude Code, Codex or Antigravity to work on your repo, one task per git worktree. Resume with state and recovery decisions intact.</td>
+    <td width="50%" valign="top">Put Claude Code, Codex or Antigravity to work on your repo, one task per worktree. Resume with state and recovery decisions intact.</td>
   </tr>
   <tr>
     <td width="50%"><a href="https://grainulator.dev"><b>Explore Grainulator ↗</b></a></td>
